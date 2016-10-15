@@ -24,6 +24,8 @@
 
 ## 物理
 
+- [Unityで物理演算ゲームの作り方 - Qiita](http://qiita.com/divideby_zero/items/491d18cbc91d7fabd700)
+
 - [Unityで磁力をシミュレートする。 - Qiita](http://qiita.com/yanosen_jp/items/c79ae51cdfb657349274)
 
 ## サンプル
