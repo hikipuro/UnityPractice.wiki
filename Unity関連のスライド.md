@@ -72,6 +72,8 @@
 
 ## プログラミング技術
 - [Unityでもう少しc#を書きたい人のためのLINQ入門](http://www.slideshare.net/moririring/unityclinq?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=54)
+- [未来のプログラミング技術をUnityで -UniRx-](http://www.slideshare.net/torisoup/unity-unirx?qid=60346056-3dd3-45e0-8ed3-1937640917cc&v=&b=&from_search=20)
+- [Unityと.NET](http://www.slideshare.net/AimingStudy/unitynet?qid=60346056-3dd3-45e0-8ed3-1937640917cc&v=&b=&from_search=27)
 
 ## チーム開発
 - [【関西ゲーム勉強会】チームビルドとUnityサービス // Speaker Deck](https://speakerdeck.com/unitydojo/guan-xi-gemumian-qiang-hui-timubirudotounitysabisu)
@@ -101,6 +103,8 @@
 - [Game Community Summit 2013 UnityでMMDを動かす会](http://www.slideshare.net/TakebuchiEiichi/gcs-23322498?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=59)
 - [Unity * スマートフォン開発で学んだこと](http://www.slideshare.net/KatsutoshiMakino/unity-14944288?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=55)
 - [パリの街をUnityで駆ける // Speaker Deck](https://speakerdeck.com/yandod/parifalsejie-wounitydequ-keru)
+- [「宴」実装時に得られたUnityプログラムノウハウ](http://www.slideshare.net/RyoheiTokimura/ss-35321624?qid=60346056-3dd3-45e0-8ed3-1937640917cc&v=&b=&from_search=5)
+- [Unityのオンラインゲームをhtmlに移植してわかったこと](http://www.slideshare.net/ppcchan/unityhtml?qid=60346056-3dd3-45e0-8ed3-1937640917cc&v=&b=&from_search=8)
 
 ## まとめ
 - [Cygames さんの Speaker Deck でのスライド 8件 - SSSSLIDE](http://sssslide.com/speakerdeck.com/cygames)
