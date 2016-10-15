@@ -13,6 +13,7 @@
 - [【 #Unity会 】このUnityがすごい2015年版](http://www.slideshare.net/ui_nyan/unity-sugoi)
 - [第2回 Unity講座～Unityの基本～ // Speaker Deck](https://speakerdeck.com/densan/di-2hui-unityjiang-zuo-unityfalseji-ben)
 - [Webプログラマの為のUnity入門 // Speaker Deck](https://speakerdeck.com/yandod/webpuroguramafalsewei-falseunityru-men)
+- [Introduction to Unity // Speaker Deck](https://speakerdeck.com/keijiro/introduction-to-unity)
 - [いまさら聞けないUnity小技](http://www.slideshare.net/YuichiIshii/unity-55765903?ref=http://baba-s.hatenablog.com/entry/2016/02/25/100000)
 - [アセットバンドルの管理について // Speaker Deck](https://speakerdeck.com/cygames/asetutohantorufalseguan-li-nituite)
 
