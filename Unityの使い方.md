@@ -27,6 +27,8 @@
 
 ## ブログ
 
+- [凹みTips](http://tips.hecomi.com/)
+
 - [コガネブログ](http://baba-s.hatenablog.com/)
 
 
