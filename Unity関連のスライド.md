@@ -53,6 +53,9 @@
 - [テストを書こう、Unity編](http://www.slideshare.net/hirotoimoto1/unityunittest?ref=http://baba-s.hatenablog.com/entry/2016/04/13/130000)
 - [Unity で Unit な Test を書いてみた // Speaker Deck](https://speakerdeck.com/monry/unity-de-unit-na-test-woshu-itemita)
 
+## 多言語対応
+- [[LT] Unity製のゲームをローカライズした話(簡易版) // Speaker Deck](https://speakerdeck.com/pchin/lt-unityzhi-falsegemuworokaraizusitahua-jian-yi-ban)
+
 ## ビルド・CI
 - [Unity に於ける iOS ビルド自動化のおはなし - 20141030 第26回 Unity 勉強会](http://www.slideshare.net/monry84/20141030-26-unity?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=31)
 - [Visual Studio OnlineとUnityを使った バージョン管理と 継続的インテグレーション](http://www.slideshare.net/kaorun55/visual-studio-onlineunity?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=60)
