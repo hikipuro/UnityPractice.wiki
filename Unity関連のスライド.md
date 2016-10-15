@@ -12,11 +12,14 @@
 - [いまさら聞けないUnity小技](http://www.slideshare.net/YuichiIshii/unity-55765903?ref=http://baba-s.hatenablog.com/entry/2016/02/25/100000)
 - [Unity初心者が2 d sprite使ってゲームを作ってみた【前半戦】](http://www.slideshare.net/toshitakamuraishi/unity2-d-sprite-31701418?ref=http://liveloop.jp/archives/270)
 - [Unity＋スマホで3Dゲーム開発最適化するための考え方 - SSSSLIDE](http://sssslide.com/speakerdeck.com/cygames/unity-sumahode3dgemukai-fa-zui-shi-hua-surutamefalsekao-efang)
-
+- [アセットバンドルの管理について // Speaker Deck](https://speakerdeck.com/cygames/asetutohantorufalseguan-li-nituite)
 
 ## GUI
 - [【Unity道場】モダンなUIの提案と実装 前編 // Speaker Deck](https://speakerdeck.com/unitydojo/unitydao-chang-modannauifalseti-an-toshi-zhuang-qian-bian)
 - [【Unity道場】モダンなUIの提案と実装 後編 // Speaker Deck](https://speakerdeck.com/unitydojo/unitydao-chang-modannauifalseti-an-toshi-zhuang-hou-bian)
+
+## サウンド
+- [猫でもわかるUnityサウンド](http://abc.android-group.jp/2014w/wp-content/uploads/sites/2/2014/12/ABC2014Winter_UnitySound.pdf)
 
 ## パフォーマンスチューニング
 - [Unityプロファイラについて](http://www.slideshare.net/miokutani/unity-65578795)
@@ -25,9 +28,6 @@
 ## VR
 - [20160902 unity勉強会発表資料](http://www.slideshare.net/WheetTweet/20160902-unity)
   - HoloLensのアプリ開発
-
-## サウンド
-- [猫でもわかるUnityサウンド](http://abc.android-group.jp/2014w/wp-content/uploads/sites/2/2014/12/ABC2014Winter_UnitySound.pdf)
 
 ## テスト・デバッグ
 - [ゲーム開発におけるデバッグ作業の自動化 ～ OpenCVの「眼」で捉え、Pythonの「脳」が思考し、Appiumの「指」で動かす // Speaker Deck](https://speakerdeck.com/cygames/gemukai-fa-niokerudebatuguzuo-ye-falsezi-dong-hua-opencvfalse-yan-dezhuo-e-pythonfalse-noy-gasi-kao-si-appiumfalse-zhi-dedong-kasu)
@@ -38,6 +38,7 @@
 
 ## プラグイン
 - [FlashToUnityについて // Speaker Deck](https://speakerdeck.com/cygames/flashtounitynituite)
+- [内製タイムラインツールCuttの紹介 // Speaker Deck](https://speakerdeck.com/cygames/nei-zhi-taimurainturucuttfalseshao-jie)
 - [2016/8/9 YEBIS for Unity (beta)のご紹介/Iwate Game Factory 2016 Summer Event // Speaker Deck](https://speakerdeck.com/harukasao/iwate-game-factory-2016-summer-event)
 
 ## 事例
