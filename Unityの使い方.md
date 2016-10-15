@@ -45,6 +45,8 @@
 - [20160902 unity勉強会発表資料](http://www.slideshare.net/WheetTweet/20160902-unity)
   - HoloLensのアプリ開発
 
+- [Unityプロファイラについて](http://www.slideshare.net/miokutani/unity-65578795)
+
 ## GUI
 
 - [uGUI (UnityのUI機能) の使い方まとめ - mikan_daisuki’s blog](http://mikan-daisuki.hatenablog.com/entry/2016/01/11/175010)
