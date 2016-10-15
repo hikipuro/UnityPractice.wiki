@@ -42,6 +42,9 @@
 
 - [2016/8/9 YEBIS for Unity (beta)のご紹介/Iwate Game Factory 2016 Summer Event // Speaker Deck](https://speakerdeck.com/harukasao/iwate-game-factory-2016-summer-event)
 
+- [20160902 unity勉強会発表資料](http://www.slideshare.net/WheetTweet/20160902-unity)
+  - HoloLensのアプリ開発
+
 ## GUI
 
 - [uGUI (UnityのUI機能) の使い方まとめ - mikan_daisuki’s blog](http://mikan-daisuki.hatenablog.com/entry/2016/01/11/175010)
