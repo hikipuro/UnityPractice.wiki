@@ -36,6 +36,8 @@
 
 - [Unityにおけるメモリ管理 // Speaker Deck](https://speakerdeck.com/cygames/unityniokerumemoriguan-li-1)
 
+- [Cygames さんの Speaker Deck でのスライド 8件 - SSSSLIDE](http://sssslide.com/speakerdeck.com/cygames)
+
 ## GUI
 
 - [uGUI (UnityのUI機能) の使い方まとめ - mikan_daisuki’s blog](http://mikan-daisuki.hatenablog.com/entry/2016/01/11/175010)
