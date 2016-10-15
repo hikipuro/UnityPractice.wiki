@@ -20,6 +20,7 @@
 ## GUI
 - [【Unity道場】モダンなUIの提案と実装 前編 // Speaker Deck](https://speakerdeck.com/unitydojo/unitydao-chang-modannauifalseti-an-toshi-zhuang-qian-bian)
 - [【Unity道場】モダンなUIの提案と実装 後編 // Speaker Deck](https://speakerdeck.com/unitydojo/unitydao-chang-modannauifalseti-an-toshi-zhuang-hou-bian)
+- [Unite2015 uGUIの拡張と応用](http://www.slideshare.net/RyoheiTokimura/unite2015-u-gui?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=26)
 
 ## サウンド
 - [猫でもわかるUnityサウンド](http://abc.android-group.jp/2014w/wp-content/uploads/sites/2/2014/12/ABC2014Winter_UnitySound.pdf)
@@ -41,6 +42,7 @@
 - [【関西ゲーム勉強会】チームビルドとUnityサービス // Speaker Deck](https://speakerdeck.com/unitydojo/guan-xi-gemumian-qiang-hui-timubirudotounitysabisu)
 
 ## プラグイン
+- [Unity ネイティブプラグインの作成について](http://www.slideshare.net/tatsuhikoyamamura/unity-15594873?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=23)
 - [FlashToUnityについて // Speaker Deck](https://speakerdeck.com/cygames/flashtounitynituite)
 - [内製タイムラインツールCuttの紹介 // Speaker Deck](https://speakerdeck.com/cygames/nei-zhi-taimurainturucuttfalseshao-jie)
 - [2016/8/9 YEBIS for Unity (beta)のご紹介/Iwate Game Factory 2016 Summer Event // Speaker Deck](https://speakerdeck.com/harukasao/iwate-game-factory-2016-summer-event)
@@ -48,12 +50,14 @@
 ## モデリング
 - [最新Mayaを使ったUnity 5向けキャラクターセットアップセミナー＆使いこなしTips](http://www.slideshare.net/nyaakobayashi/mayaunity-5tips?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=2)
 - [UnityとBlenderハンズオン第10章](http://www.slideshare.net/yaju88/unityblender10-55356833?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=12)
+- [Mayaカメラデータunityインストール](http://www.slideshare.net/nyaakobayashi/mayaunity?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=24)
 
 ## 事例
 - [Unity×HTMLで作るiPhone オンラインゲーム開発事例](http://www.slideshare.net/ppcchan/unityhtmliphone?ref=http://curious-boys.hatenablog.com/entry/2015/11/22/094154)
 - [ゲーム開発初心者の僕がUnity + WebSocketで何か作ってみた](http://www.slideshare.net/kadoppe/unity-websocket?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=7)
 - [学生がUnityで2 dゲームを作るとこうなる](http://www.slideshare.net/shimuraya69/unity2-d?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=9)
 - [Unity × graphics × effects](http://www.slideshare.net/sugi_cho/unity-graphics-effects?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=16)
+- [UnityとnodeとMMDと](http://www.slideshare.net/sters/unitynodemmd-14295799?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=30)
 
 ## まとめ
 - [Cygames さんの Speaker Deck でのスライド 8件 - SSSSLIDE](http://sssslide.com/speakerdeck.com/cygames)
