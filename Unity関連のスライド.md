@@ -52,9 +52,13 @@
 
 ## ビルド・CI
 - [Unity に於ける iOS ビルド自動化のおはなし - 20141030 第26回 Unity 勉強会](http://www.slideshare.net/monry84/20141030-26-unity?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=31)
+- [Visual Studio OnlineとUnityを使った バージョン管理と 継続的インテグレーション](http://www.slideshare.net/kaorun55/visual-studio-onlineunity?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=60)
 
 ## マルチプラットフォーム
 - [Microsoft × Unity - Visual Studio Tools for Unityを使った開発・デバッグ、Unityによる…](http://www.slideshare.net/oniak3/cedec2014-vstuuniversal-windowsapps?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=49)
+
+## プログラミング技術
+- [Unityでもう少しc#を書きたい人のためのLINQ入門](http://www.slideshare.net/moririring/unityclinq?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=54)
 
 ## チーム開発
 - [【関西ゲーム勉強会】チームビルドとUnityサービス // Speaker Deck](https://speakerdeck.com/unitydojo/guan-xi-gemumian-qiang-hui-timubirudotounitysabisu)
@@ -77,6 +81,10 @@
 - [Unity × graphics × effects](http://www.slideshare.net/sugi_cho/unity-graphics-effects?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=16)
 - [UnityとnodeとMMDと](http://www.slideshare.net/sters/unitynodemmd-14295799?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=30)
 - [ゴルフゲームでUnityの限界を突破する方法](http://www.slideshare.net/nohinahidenari/unity-14860185?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=35)
+- [Unity初心者が2 d sprite使ってゲームを作ってみた【後半戦】](http://www.slideshare.net/toshitakamuraishi/unity2-d-sprite-32060225?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=57)
+- [【ハンズオン】初めてのUnityで作る「3D野球盤」_"8a1"20150204発表資料](http://www.slideshare.net/apc_8a1/8a120150204-unity?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=53)
+- [Game Community Summit 2013 UnityでMMDを動かす会](http://www.slideshare.net/TakebuchiEiichi/gcs-23322498?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=59)
+- [Unity * スマートフォン開発で学んだこと](http://www.slideshare.net/KatsutoshiMakino/unity-14944288?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=55)
 
 ## まとめ
 - [Cygames さんの Speaker Deck でのスライド 8件 - SSSSLIDE](http://sssslide.com/speakerdeck.com/cygames)
