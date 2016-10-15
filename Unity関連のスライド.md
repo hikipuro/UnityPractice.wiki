@@ -84,6 +84,7 @@
 - [内製タイムラインツールCuttの紹介 // Speaker Deck](https://speakerdeck.com/cygames/nei-zhi-taimurainturucuttfalseshao-jie)
 - [2016/8/9 YEBIS for Unity (beta)のご紹介/Iwate Game Factory 2016 Summer Event // Speaker Deck](https://speakerdeck.com/harukasao/iwate-game-factory-2016-summer-event)
 - [「ADX2 LE」Unity プラグイン クイック導入ガイド](http://www.slideshare.net/takaakiichijo/adx2-leunity-23607481?qid=60346056-3dd3-45e0-8ed3-1937640917cc&v=&b=&from_search=32)
+- [Unityで PhotonCloudを使ってリアルタイム・マルチプレイヤーゲームを作っちゃおう【導入編】](http://www.slideshare.net/GMOCloudJP/unity-photoncloud?qid=60346056-3dd3-45e0-8ed3-1937640917cc&v=&b=&from_search=29)
 
 ## モデリング
 - [最新Mayaを使ったUnity 5向けキャラクターセットアップセミナー＆使いこなしTips](http://www.slideshare.net/nyaakobayashi/mayaunity-5tips?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=2)
