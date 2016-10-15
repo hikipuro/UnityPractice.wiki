@@ -3,6 +3,8 @@
 - [Unityについて - Qiita](http://qiita.com/ikemonn/items/1386c2218b0ec4d75b3c)
   - プロジェクトビュー、ヒエラルキービュー等、基本的な画面構成についての説明
 
+- [UnityでGameObjectの作成とコンポーネントの生成 - Qiita](http://qiita.com/Mizuki901/items/7b8e1e76419be5eb74a2)
+
 - [[Unity] Sceneの役割や使い方をざっくりまとめた - Qiita](http://qiita.com/lycoris102/items/bf0a9ec4a653b4dd97b9)
   - シーンの扱い方について
 
