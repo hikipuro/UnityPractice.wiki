@@ -12,4 +12,4 @@
 
 
 ### Unity の使い方
-- [Unity の使い方](Unityの使い方)
+- [Unity の使い方 (リンク集)](Unityの使い方)
