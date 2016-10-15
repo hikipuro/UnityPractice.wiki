@@ -59,6 +59,9 @@
 ## マルチプラットフォーム
 - [Microsoft × Unity - Visual Studio Tools for Unityを使った開発・デバッグ、Unityによる…](http://www.slideshare.net/oniak3/cedec2014-vstuuniversal-windowsapps?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=49)
 
+## 電子工作
+- [Unity and Arduino // Speaker Deck](https://speakerdeck.com/keijiro/unity-and-arduino)
+
 ## プログラミング技術
 - [Unityでもう少しc#を書きたい人のためのLINQ入門](http://www.slideshare.net/moririring/unityclinq?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=54)
 
