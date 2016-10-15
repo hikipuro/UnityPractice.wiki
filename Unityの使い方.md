@@ -30,6 +30,8 @@
 
 - [uGUI (UnityのUI機能) の使い方まとめ - mikan_daisuki’s blog](http://mikan-daisuki.hatenablog.com/entry/2016/01/11/175010)
 
+- [unity:DOTweenを使った、uGUIの画面スライドについて | Actors Computer Entertainment](http://www.actorscomputer.com/?p=127)
+
 ## 物理
 
 - [Unityで物理演算ゲームの作り方 - Qiita](http://qiita.com/divideby_zero/items/491d18cbc91d7fabd700)
