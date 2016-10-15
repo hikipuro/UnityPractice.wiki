@@ -60,6 +60,9 @@
 - ['unity' on SlideShare](http://www.slideshare.net/search/slideshow?searchfrom=header&q=unity)
   - SlideShare で unity を検索した結果画面
 
+- [Speaker Deck - Share Presentations without the Mess](https://speakerdeck.com/search?utf8=%E2%9C%93&q=unity)
+  - Speaker Deck で unity を検索した結果画面
+
 ## GUI
 
 - [uGUI (UnityのUI機能) の使い方まとめ - mikan_daisuki’s blog](http://mikan-daisuki.hatenablog.com/entry/2016/01/11/175010)
