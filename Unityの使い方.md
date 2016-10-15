@@ -15,3 +15,9 @@
 ## チュートリアル
 
 - [【Unity2D】Unityで2Dミニゲームを作るチュートリアル（第１回） - Qiita](http://qiita.com/2dgames_jp/items/11bb76167fb44bb5af5f)
+
+
+## エディタ拡張
+
+- [Unity エディタ拡張](http://www.slideshare.net/shotababa359/unity-49731764)
+
