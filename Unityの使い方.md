@@ -49,6 +49,8 @@
 
 - [【 #Unity会 】このUnityがすごい2015年版](http://www.slideshare.net/ui_nyan/unity-sugoi)
 
+- [テストを書こう、Unity編](http://www.slideshare.net/hirotoimoto1/unityunittest?ref=http://baba-s.hatenablog.com/entry/2016/04/13/130000)
+
 ## GUI
 
 - [uGUI (UnityのUI機能) の使い方まとめ - mikan_daisuki’s blog](http://mikan-daisuki.hatenablog.com/entry/2016/01/11/175010)
