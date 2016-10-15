@@ -11,8 +11,9 @@
 - [Unity入門ハンズオン](http://www.slideshare.net/hirumakazuya/unity-65217682?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=39)
 - [Unityの開発環境が生み出す可能性](http://www.slideshare.net/MakotoItoh/unity-nongame?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=43)
 - [【 #Unity会 】このUnityがすごい2015年版](http://www.slideshare.net/ui_nyan/unity-sugoi)
+- [第2回 Unity講座～Unityの基本～ // Speaker Deck](https://speakerdeck.com/densan/di-2hui-unityjiang-zuo-unityfalseji-ben)
+- [Webプログラマの為のUnity入門 // Speaker Deck](https://speakerdeck.com/yandod/webpuroguramafalsewei-falseunityru-men)
 - [いまさら聞けないUnity小技](http://www.slideshare.net/YuichiIshii/unity-55765903?ref=http://baba-s.hatenablog.com/entry/2016/02/25/100000)
-- [Unity初心者が2 d sprite使ってゲームを作ってみた【前半戦】](http://www.slideshare.net/toshitakamuraishi/unity2-d-sprite-31701418?ref=http://liveloop.jp/archives/270)
 - [アセットバンドルの管理について // Speaker Deck](https://speakerdeck.com/cygames/asetutohantorufalseguan-li-nituite)
 
 ## 考え方
@@ -49,6 +50,7 @@
 ## テスト・デバッグ
 - [ゲーム開発におけるデバッグ作業の自動化 ～ OpenCVの「眼」で捉え、Pythonの「脳」が思考し、Appiumの「指」で動かす // Speaker Deck](https://speakerdeck.com/cygames/gemukai-fa-niokerudebatuguzuo-ye-falsezi-dong-hua-opencvfalse-yan-dezhuo-e-pythonfalse-noy-gasi-kao-si-appiumfalse-zhi-dedong-kasu)
 - [テストを書こう、Unity編](http://www.slideshare.net/hirotoimoto1/unityunittest?ref=http://baba-s.hatenablog.com/entry/2016/04/13/130000)
+- [Unity で Unit な Test を書いてみた // Speaker Deck](https://speakerdeck.com/monry/unity-de-unit-na-test-woshu-itemita)
 
 ## ビルド・CI
 - [Unity に於ける iOS ビルド自動化のおはなし - 20141030 第26回 Unity 勉強会](http://www.slideshare.net/monry84/20141030-26-unity?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=31)
@@ -73,6 +75,7 @@
 - [最新Mayaを使ったUnity 5向けキャラクターセットアップセミナー＆使いこなしTips](http://www.slideshare.net/nyaakobayashi/mayaunity-5tips?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=2)
 - [UnityとBlenderハンズオン第10章](http://www.slideshare.net/yaju88/unityblender10-55356833?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=12)
 - [Mayaカメラデータunityインストール](http://www.slideshare.net/nyaakobayashi/mayaunity?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=24)
+- [実在の地形データをUnityで利用する // Speaker Deck](https://speakerdeck.com/warapuri/shi-zai-falsedi-xing-detawounitydeli-yong-suru)
 
 ## 事例
 - [Unity×HTMLで作るiPhone オンラインゲーム開発事例](http://www.slideshare.net/ppcchan/unityhtmliphone?ref=http://curious-boys.hatenablog.com/entry/2015/11/22/094154)
@@ -81,10 +84,12 @@
 - [Unity × graphics × effects](http://www.slideshare.net/sugi_cho/unity-graphics-effects?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=16)
 - [UnityとnodeとMMDと](http://www.slideshare.net/sters/unitynodemmd-14295799?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=30)
 - [ゴルフゲームでUnityの限界を突破する方法](http://www.slideshare.net/nohinahidenari/unity-14860185?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=35)
+- [Unity初心者が2 d sprite使ってゲームを作ってみた【前半戦】](http://www.slideshare.net/toshitakamuraishi/unity2-d-sprite-31701418?ref=http://liveloop.jp/archives/270)
 - [Unity初心者が2 d sprite使ってゲームを作ってみた【後半戦】](http://www.slideshare.net/toshitakamuraishi/unity2-d-sprite-32060225?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=57)
 - [【ハンズオン】初めてのUnityで作る「3D野球盤」_"8a1"20150204発表資料](http://www.slideshare.net/apc_8a1/8a120150204-unity?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=53)
 - [Game Community Summit 2013 UnityでMMDを動かす会](http://www.slideshare.net/TakebuchiEiichi/gcs-23322498?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=59)
 - [Unity * スマートフォン開発で学んだこと](http://www.slideshare.net/KatsutoshiMakino/unity-14944288?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=55)
+- [パリの街をUnityで駆ける // Speaker Deck](https://speakerdeck.com/yandod/parifalsejie-wounitydequ-keru)
 
 ## まとめ
 - [Cygames さんの Speaker Deck でのスライド 8件 - SSSSLIDE](http://sssslide.com/speakerdeck.com/cygames)
