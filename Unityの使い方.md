@@ -34,6 +34,8 @@
 
 - [【Unity道場】モダンなUIの提案と実装 後編 // Speaker Deck](https://speakerdeck.com/unitydojo/unitydao-chang-modannauifalseti-an-toshi-zhuang-hou-bian)
 
+- [Unityにおけるメモリ管理 // Speaker Deck](https://speakerdeck.com/cygames/unityniokerumemoriguan-li-1)
+
 ## GUI
 
 - [uGUI (UnityのUI機能) の使い方まとめ - mikan_daisuki’s blog](http://mikan-daisuki.hatenablog.com/entry/2016/01/11/175010)
