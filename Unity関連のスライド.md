@@ -1,0 +1,36 @@
+- ['unity' on SlideShare](http://www.slideshare.net/search/slideshow?searchfrom=header&q=unity)
+  - SlideShare で unity を検索した結果画面
+
+- [Speaker Deck - Share Presentations without the Mess](https://speakerdeck.com/search?utf8=%E2%9C%93&q=unity)
+  - Speaker Deck で unity を検索した結果画面
+
+- [【Unity道場】はじめてのUnity // Speaker Deck](https://speakerdeck.com/unitydojo/unitydao-chang-hazimetefalseunity)
+
+- [【Unity道場】モダンなUIの提案と実装 前編 // Speaker Deck](https://speakerdeck.com/unitydojo/unitydao-chang-modannauifalseti-an-toshi-zhuang-qian-bian)
+
+- [【Unity道場】モダンなUIの提案と実装 後編 // Speaker Deck](https://speakerdeck.com/unitydojo/unitydao-chang-modannauifalseti-an-toshi-zhuang-hou-bian)
+
+- [Unityにおけるメモリ管理 // Speaker Deck](https://speakerdeck.com/cygames/unityniokerumemoriguan-li-1)
+
+- [Cygames さんの Speaker Deck でのスライド 8件 - SSSSLIDE](http://sssslide.com/speakerdeck.com/cygames)
+
+- [【関西ゲーム勉強会】チームビルドとUnityサービス // Speaker Deck](https://speakerdeck.com/unitydojo/guan-xi-gemumian-qiang-hui-timubirudotounitysabisu)
+
+- [2016/8/9 YEBIS for Unity (beta)のご紹介/Iwate Game Factory 2016 Summer Event // Speaker Deck](https://speakerdeck.com/harukasao/iwate-game-factory-2016-summer-event)
+
+- [20160902 unity勉強会発表資料](http://www.slideshare.net/WheetTweet/20160902-unity)
+  - HoloLensのアプリ開発
+
+- [Unityプロファイラについて](http://www.slideshare.net/miokutani/unity-65578795)
+
+- [【 #Unity会 】このUnityがすごい2015年版](http://www.slideshare.net/ui_nyan/unity-sugoi)
+
+- [テストを書こう、Unity編](http://www.slideshare.net/hirotoimoto1/unityunittest?ref=http://baba-s.hatenablog.com/entry/2016/04/13/130000)
+
+- [いまさら聞けないUnity小技](http://www.slideshare.net/YuichiIshii/unity-55765903?ref=http://baba-s.hatenablog.com/entry/2016/02/25/100000)
+
+- [Unity×HTMLで作るiPhone オンラインゲーム開発事例](http://www.slideshare.net/ppcchan/unityhtmliphone?ref=http://curious-boys.hatenablog.com/entry/2015/11/22/094154)
+
+- [猫でもわかるUnityサウンド](http://abc.android-group.jp/2014w/wp-content/uploads/sites/2/2014/12/ABC2014Winter_UnitySound.pdf)
+
+- [Unity初心者が2 d sprite使ってゲームを作ってみた【前半戦】](http://www.slideshare.net/toshitakamuraishi/unity2-d-sprite-31701418?ref=http://liveloop.jp/archives/270)
