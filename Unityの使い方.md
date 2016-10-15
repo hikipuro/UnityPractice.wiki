@@ -26,6 +26,10 @@
 
 - [【Unity2D】Unityで2Dミニゲームを作るチュートリアル（第１回） - Qiita](http://qiita.com/2dgames_jp/items/11bb76167fb44bb5af5f)
 
+## GUI
+
+- [uGUI (UnityのUI機能) の使い方まとめ - mikan_daisuki’s blog](http://mikan-daisuki.hatenablog.com/entry/2016/01/11/175010)
+
 ## 物理
 
 - [Unityで物理演算ゲームの作り方 - Qiita](http://qiita.com/divideby_zero/items/491d18cbc91d7fabd700)
