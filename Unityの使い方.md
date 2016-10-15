@@ -1,3 +1,7 @@
+## 公式のドキュメント
+
+- [Unity - マニュアル: Unity マニュアル](https://docs.unity3d.com/ja/current/Manual/)
+
 ## 基本的な使い方
 
 - [Unityについて - Qiita](http://qiita.com/ikemonn/items/1386c2218b0ec4d75b3c)
