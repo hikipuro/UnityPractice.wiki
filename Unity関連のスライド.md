@@ -35,11 +35,14 @@
 
 ## エフェクト
 - [Unityのポストエフェクトで遊ぶ！](http://www.slideshare.net/calmbooks/unity-38485570?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=44)
+- [Unity 5.4 & 5.5 エフェクトアップデート // Speaker Deck](https://speakerdeck.com/unitydojo/unity-5-dot-4-and-5-dot-5-ehuekutoatupudeto)
+- [【2/21Unity道場】パーティクル講座 // Speaker Deck](https://speakerdeck.com/unitydojo/21unitydao-chang-pateikurujiang-zuo)
 
 ## パフォーマンスチューニング
 - [Unityプロファイラについて](http://www.slideshare.net/miokutani/unity-65578795)
 - [Unityにおけるメモリ管理 // Speaker Deck](https://speakerdeck.com/cygames/unityniokerumemoriguan-li-1)
 - [Unityとスマートフォンアプリの最適化](http://www.slideshare.net/colopl/unity-12567389?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=50)
+- [Unityスマートフォンアプリの パフォーマンス最適化 // Speaker Deck](https://speakerdeck.com/sgeengineer/unitysumatohuonapurifalse-pahuomansuzui-shi-hua)
 
 ## VR
 - [第１回　【初心者向け】Unity+Oculus Riftで次世代の3Dゲームを作って感じるワークショップ](http://www.slideshare.net/YuichiIshii/unity-oculus-20140208?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=1)
@@ -62,6 +65,7 @@
 
 ## マルチプラットフォーム
 - [Microsoft × Unity - Visual Studio Tools for Unityを使った開発・デバッグ、Unityによる…](http://www.slideshare.net/oniak3/cedec2014-vstuuniversal-windowsapps?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=49)
+- [Unityを使ったマルチプラットフォームの開発の実際 // Speaker Deck](https://speakerdeck.com/tayutau/unitywoshi-tutamarutipuratutohuomufalsekai-fa-falseshi-ji)
 
 ## 電子工作
 - [Unity and Arduino // Speaker Deck](https://speakerdeck.com/keijiro/unity-and-arduino)
