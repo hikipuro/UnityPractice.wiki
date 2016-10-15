@@ -38,6 +38,9 @@
 - [ゲーム開発におけるデバッグ作業の自動化 ～ OpenCVの「眼」で捉え、Pythonの「脳」が思考し、Appiumの「指」で動かす // Speaker Deck](https://speakerdeck.com/cygames/gemukai-fa-niokerudebatuguzuo-ye-falsezi-dong-hua-opencvfalse-yan-dezhuo-e-pythonfalse-noy-gasi-kao-si-appiumfalse-zhi-dedong-kasu)
 - [テストを書こう、Unity編](http://www.slideshare.net/hirotoimoto1/unityunittest?ref=http://baba-s.hatenablog.com/entry/2016/04/13/130000)
 
+## ビルド・CI
+- [Unity に於ける iOS ビルド自動化のおはなし - 20141030 第26回 Unity 勉強会](http://www.slideshare.net/monry84/20141030-26-unity?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=31)
+
 ## チーム開発
 - [【関西ゲーム勉強会】チームビルドとUnityサービス // Speaker Deck](https://speakerdeck.com/unitydojo/guan-xi-gemumian-qiang-hui-timubirudotounitysabisu)
 
