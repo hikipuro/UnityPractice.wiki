@@ -53,6 +53,8 @@
 
 - [いまさら聞けないUnity小技](http://www.slideshare.net/YuichiIshii/unity-55765903?ref=http://baba-s.hatenablog.com/entry/2016/02/25/100000)
 
+- [Unity×HTMLで作るiPhone オンラインゲーム開発事例](http://www.slideshare.net/ppcchan/unityhtmliphone?ref=http://curious-boys.hatenablog.com/entry/2015/11/22/094154)
+
 ## GUI
 
 - [uGUI (UnityのUI機能) の使い方まとめ - mikan_daisuki’s blog](http://mikan-daisuki.hatenablog.com/entry/2016/01/11/175010)
