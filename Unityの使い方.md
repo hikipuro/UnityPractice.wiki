@@ -83,6 +83,8 @@
 
 ## エディタ拡張
 
+- [過去の資料集 - エディター拡張入門](http://anchan828.github.io/editor-manual/web/past_works.html)
+
 - [Unity エディタ拡張](http://www.slideshare.net/shotababa359/unity-49731764)
 
 ## ブログ
