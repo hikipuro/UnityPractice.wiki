@@ -40,6 +40,8 @@
 
 - [【関西ゲーム勉強会】チームビルドとUnityサービス // Speaker Deck](https://speakerdeck.com/unitydojo/guan-xi-gemumian-qiang-hui-timubirudotounitysabisu)
 
+- [2016/8/9 YEBIS for Unity (beta)のご紹介/Iwate Game Factory 2016 Summer Event // Speaker Deck](https://speakerdeck.com/harukasao/iwate-game-factory-2016-summer-event)
+
 ## GUI
 
 - [uGUI (UnityのUI機能) の使い方まとめ - mikan_daisuki’s blog](http://mikan-daisuki.hatenablog.com/entry/2016/01/11/175010)
