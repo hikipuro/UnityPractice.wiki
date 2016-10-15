@@ -11,8 +11,11 @@
 - [【 #Unity会 】このUnityがすごい2015年版](http://www.slideshare.net/ui_nyan/unity-sugoi)
 - [いまさら聞けないUnity小技](http://www.slideshare.net/YuichiIshii/unity-55765903?ref=http://baba-s.hatenablog.com/entry/2016/02/25/100000)
 - [Unity初心者が2 d sprite使ってゲームを作ってみた【前半戦】](http://www.slideshare.net/toshitakamuraishi/unity2-d-sprite-31701418?ref=http://liveloop.jp/archives/270)
-- [Unity＋スマホで3Dゲーム開発最適化するための考え方 - SSSSLIDE](http://sssslide.com/speakerdeck.com/cygames/unity-sumahode3dgemukai-fa-zui-shi-hua-surutamefalsekao-efang)
 - [アセットバンドルの管理について // Speaker Deck](https://speakerdeck.com/cygames/asetutohantorufalseguan-li-nituite)
+
+## 考え方
+- [Unity＋スマホで3Dゲーム開発最適化するための考え方 - SSSSLIDE](http://sssslide.com/speakerdeck.com/cygames/unity-sumahode3dgemukai-fa-zui-shi-hua-surutamefalsekao-efang)
+- [ゲームデザイナーのためのキャラクター表現＆コンセプトメイキング：抜粋版](http://www.slideshare.net/nyaakobayashi/ss-53772795?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=17)
 
 ## GUI
 - [【Unity道場】モダンなUIの提案と実装 前編 // Speaker Deck](https://speakerdeck.com/unitydojo/unitydao-chang-modannauifalseti-an-toshi-zhuang-qian-bian)
@@ -26,6 +29,7 @@
 - [Unityにおけるメモリ管理 // Speaker Deck](https://speakerdeck.com/cygames/unityniokerumemoriguan-li-1)
 
 ## VR
+- [第１回　【初心者向け】Unity+Oculus Riftで次世代の3Dゲームを作って感じるワークショップ](http://www.slideshare.net/YuichiIshii/unity-oculus-20140208?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=1)
 - [20160902 unity勉強会発表資料](http://www.slideshare.net/WheetTweet/20160902-unity)
   - HoloLensのアプリ開発
 
@@ -41,8 +45,15 @@
 - [内製タイムラインツールCuttの紹介 // Speaker Deck](https://speakerdeck.com/cygames/nei-zhi-taimurainturucuttfalseshao-jie)
 - [2016/8/9 YEBIS for Unity (beta)のご紹介/Iwate Game Factory 2016 Summer Event // Speaker Deck](https://speakerdeck.com/harukasao/iwate-game-factory-2016-summer-event)
 
+## モデリング
+- [最新Mayaを使ったUnity 5向けキャラクターセットアップセミナー＆使いこなしTips](http://www.slideshare.net/nyaakobayashi/mayaunity-5tips?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=2)
+- [UnityとBlenderハンズオン第10章](http://www.slideshare.net/yaju88/unityblender10-55356833?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=12)
+
 ## 事例
 - [Unity×HTMLで作るiPhone オンラインゲーム開発事例](http://www.slideshare.net/ppcchan/unityhtmliphone?ref=http://curious-boys.hatenablog.com/entry/2015/11/22/094154)
+- [ゲーム開発初心者の僕がUnity + WebSocketで何か作ってみた](http://www.slideshare.net/kadoppe/unity-websocket?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=7)
+- [学生がUnityで2 dゲームを作るとこうなる](http://www.slideshare.net/shimuraya69/unity2-d?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=9)
+- [Unity × graphics × effects](http://www.slideshare.net/sugi_cho/unity-graphics-effects?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=16)
 
 ## まとめ
 - [Cygames さんの Speaker Deck でのスライド 8件 - SSSSLIDE](http://sssslide.com/speakerdeck.com/cygames)
