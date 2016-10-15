@@ -28,6 +28,8 @@
 
 ## スライド
 
+- [【Unity道場】モダンなUIの提案と実装 前編 // Speaker Deck](https://speakerdeck.com/unitydojo/unitydao-chang-modannauifalseti-an-toshi-zhuang-qian-bian)
+
 - [【Unity道場】モダンなUIの提案と実装 後編 // Speaker Deck](https://speakerdeck.com/unitydojo/unitydao-chang-modannauifalseti-an-toshi-zhuang-hou-bian)
 
 ## GUI
