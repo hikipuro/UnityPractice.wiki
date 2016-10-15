@@ -20,6 +20,10 @@
 
 - [【Unity2D】Unityで2Dミニゲームを作るチュートリアル（第１回） - Qiita](http://qiita.com/2dgames_jp/items/11bb76167fb44bb5af5f)
 
+## 物理
+
+- [Unityで磁力をシミュレートする。 - Qiita](http://qiita.com/yanosen_jp/items/c79ae51cdfb657349274)
+
 
 ## エディタ拡張
 
