@@ -14,7 +14,7 @@
 - [アセットバンドルの管理について // Speaker Deck](https://speakerdeck.com/cygames/asetutohantorufalseguan-li-nituite)
 
 ## 考え方
-- [Unity＋スマホで3Dゲーム開発最適化するための考え方 - SSSSLIDE](http://sssslide.com/speakerdeck.com/cygames/unity-sumahode3dgemukai-fa-zui-shi-hua-surutamefalsekao-efang)
+- [Unity＋スマホで3Dゲーム開発最適化するための考え方 // Speaker Deck](https://speakerdeck.com/cygames/unity-sumahode3dgemukai-fa-zui-shi-hua-surutamefalsekao-efang)
 - [ゲームデザイナーのためのキャラクター表現＆コンセプトメイキング：抜粋版](http://www.slideshare.net/nyaakobayashi/ss-53772795?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=17)
 
 ## GUI
