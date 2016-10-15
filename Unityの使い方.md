@@ -16,6 +16,8 @@
 
 - [これから始めるUnity入門 ｜ シリーズ ｜ Developers.IO](http://dev.classmethod.jp/series/%e3%81%93%e3%82%8c%e3%81%8b%e3%82%89%e5%a7%8b%e3%82%81%e3%82%8bunity%e5%85%a5%e9%96%80/)
 
+- [ゲーム開発初心者のためのUnity入門 - ＠IT](http://www.atmarkit.co.jp/ait/series/1675/)
+
 - [【Unity2D】Unityで2Dミニゲームを作るチュートリアル（第１回） - Qiita](http://qiita.com/2dgames_jp/items/11bb76167fb44bb5af5f)
 
 
