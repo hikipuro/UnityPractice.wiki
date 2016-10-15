@@ -55,6 +55,8 @@
 
 - [Unity×HTMLで作るiPhone オンラインゲーム開発事例](http://www.slideshare.net/ppcchan/unityhtmliphone?ref=http://curious-boys.hatenablog.com/entry/2015/11/22/094154)
 
+- [猫でもわかるUnityサウンド](http://abc.android-group.jp/2014w/wp-content/uploads/sites/2/2014/12/ABC2014Winter_UnitySound.pdf)
+
 ## GUI
 
 - [uGUI (UnityのUI機能) の使い方まとめ - mikan_daisuki’s blog](http://mikan-daisuki.hatenablog.com/entry/2016/01/11/175010)
