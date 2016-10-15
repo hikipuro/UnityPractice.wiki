@@ -26,13 +26,18 @@
 
 ## サウンド
 - [猫でもわかるUnityサウンド](http://abc.android-group.jp/2014w/wp-content/uploads/sites/2/2014/12/ABC2014Winter_UnitySound.pdf)
+- [SIG-Audio#6 プラグインを書かなくてもここまで出来る！Unityサウンド](http://www.slideshare.net/IGDAJ_SigAudio/sigaudio6-unity?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=52)
 
 ## ネットワーク
 - [Unityで通信してみよう！](http://www.slideshare.net/koppepan/unity-16450853?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=28)
 
+## エフェクト
+- [Unityのポストエフェクトで遊ぶ！](http://www.slideshare.net/calmbooks/unity-38485570?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=44)
+
 ## パフォーマンスチューニング
 - [Unityプロファイラについて](http://www.slideshare.net/miokutani/unity-65578795)
 - [Unityにおけるメモリ管理 // Speaker Deck](https://speakerdeck.com/cygames/unityniokerumemoriguan-li-1)
+- [Unityとスマートフォンアプリの最適化](http://www.slideshare.net/colopl/unity-12567389?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=50)
 
 ## VR
 - [第１回　【初心者向け】Unity+Oculus Riftで次世代の3Dゲームを作って感じるワークショップ](http://www.slideshare.net/YuichiIshii/unity-oculus-20140208?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=1)
@@ -47,6 +52,9 @@
 
 ## ビルド・CI
 - [Unity に於ける iOS ビルド自動化のおはなし - 20141030 第26回 Unity 勉強会](http://www.slideshare.net/monry84/20141030-26-unity?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=31)
+
+## マルチプラットフォーム
+- [Microsoft × Unity - Visual Studio Tools for Unityを使った開発・デバッグ、Unityによる…](http://www.slideshare.net/oniak3/cedec2014-vstuuniversal-windowsapps?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=49)
 
 ## チーム開発
 - [【関西ゲーム勉強会】チームビルドとUnityサービス // Speaker Deck](https://speakerdeck.com/unitydojo/guan-xi-gemumian-qiang-hui-timubirudotounitysabisu)
