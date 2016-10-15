@@ -15,6 +15,7 @@
 - [Webプログラマの為のUnity入門 // Speaker Deck](https://speakerdeck.com/yandod/webpuroguramafalsewei-falseunityru-men)
 - [Introduction to Unity // Speaker Deck](https://speakerdeck.com/keijiro/introduction-to-unity)
 - [いまさら聞けないUnity小技](http://www.slideshare.net/YuichiIshii/unity-55765903?ref=http://baba-s.hatenablog.com/entry/2016/02/25/100000)
+- [アプリ開発・運用で楽をするために知っておくべき Unity Services](http://www.slideshare.net/yasuyukikamata/unity-services-62471260?qid=60346056-3dd3-45e0-8ed3-1937640917cc&v=&b=&from_search=95)
 - [アセットバンドルの管理について // Speaker Deck](https://speakerdeck.com/cygames/asetutohantorufalseguan-li-nituite)
 
 ## 考え方
