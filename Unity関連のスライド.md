@@ -8,6 +8,8 @@
 ## 入門
 
 - [【Unity道場】はじめてのUnity // Speaker Deck](https://speakerdeck.com/unitydojo/unitydao-chang-hazimetefalseunity)
+- [Unity入門ハンズオン](http://www.slideshare.net/hirumakazuya/unity-65217682?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=39)
+- [Unityの開発環境が生み出す可能性](http://www.slideshare.net/MakotoItoh/unity-nongame?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=43)
 - [【 #Unity会 】このUnityがすごい2015年版](http://www.slideshare.net/ui_nyan/unity-sugoi)
 - [いまさら聞けないUnity小技](http://www.slideshare.net/YuichiIshii/unity-55765903?ref=http://baba-s.hatenablog.com/entry/2016/02/25/100000)
 - [Unity初心者が2 d sprite使ってゲームを作ってみた【前半戦】](http://www.slideshare.net/toshitakamuraishi/unity2-d-sprite-31701418?ref=http://liveloop.jp/archives/270)
@@ -25,6 +27,9 @@
 ## サウンド
 - [猫でもわかるUnityサウンド](http://abc.android-group.jp/2014w/wp-content/uploads/sites/2/2014/12/ABC2014Winter_UnitySound.pdf)
 
+## ネットワーク
+- [Unityで通信してみよう！](http://www.slideshare.net/koppepan/unity-16450853?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=28)
+
 ## パフォーマンスチューニング
 - [Unityプロファイラについて](http://www.slideshare.net/miokutani/unity-65578795)
 - [Unityにおけるメモリ管理 // Speaker Deck](https://speakerdeck.com/cygames/unityniokerumemoriguan-li-1)
@@ -33,6 +38,8 @@
 - [第１回　【初心者向け】Unity+Oculus Riftで次世代の3Dゲームを作って感じるワークショップ](http://www.slideshare.net/YuichiIshii/unity-oculus-20140208?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=1)
 - [20160902 unity勉強会発表資料](http://www.slideshare.net/WheetTweet/20160902-unity)
   - HoloLensのアプリ開発
+- [Unity初心者が初めてHTC ViveでVRゲームを作ってみた](http://www.slideshare.net/yasutakakurihara/unityhtc-vivevr-64977664?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=38)
+- [UnityによるVR開発 - 基本編 -](http://www.slideshare.net/takatat/unityvr?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=48)
 
 ## テスト・デバッグ
 - [ゲーム開発におけるデバッグ作業の自動化 ～ OpenCVの「眼」で捉え、Pythonの「脳」が思考し、Appiumの「指」で動かす // Speaker Deck](https://speakerdeck.com/cygames/gemukai-fa-niokerudebatuguzuo-ye-falsezi-dong-hua-opencvfalse-yan-dezhuo-e-pythonfalse-noy-gasi-kao-si-appiumfalse-zhi-dedong-kasu)
@@ -61,6 +68,7 @@
 - [学生がUnityで2 dゲームを作るとこうなる](http://www.slideshare.net/shimuraya69/unity2-d?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=9)
 - [Unity × graphics × effects](http://www.slideshare.net/sugi_cho/unity-graphics-effects?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=16)
 - [UnityとnodeとMMDと](http://www.slideshare.net/sters/unitynodemmd-14295799?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=30)
+- [ゴルフゲームでUnityの限界を突破する方法](http://www.slideshare.net/nohinahidenari/unity-14860185?qid=3ffe65b9-9466-48ec-ba06-6dfb70335d49&v=&b=&from_search=35)
 
 ## まとめ
 - [Cygames さんの Speaker Deck でのスライド 8件 - SSSSLIDE](http://sssslide.com/speakerdeck.com/cygames)
