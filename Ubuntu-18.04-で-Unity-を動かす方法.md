@@ -34,4 +34,83 @@ Unity Hub をインストールしておくと、 Unity Hub の GUI からイン
 - プロジェクト名等を入力して「作成」ボタンを押す
 - Unity が起動する
 
-ここで、「Failed to initialize unity graphics」と表示されて Unity が起動できない場合は、
+ここで、「Failed to initialize unity graphics」と表示されて Unity が起動できない場合は、[このページ](https://forum.unity.com/threads/unity-on-linux-release-notes-and-known-issues.350256/) から、必要なパッケージがインストールされているか確認してください。
+「Dependencies and Recommended Packages」のところに、起動に必要なパッケージの一覧が書かれています。
+簡単に確認できるように、コピペで使えるコマンド一覧を書いておきます。ターミナルに張り付けると確認できます。
+一気に全部コピペすると問題が起こった時に対処できなくなりそうなので、２，３行ずつ張り付けてみて、様子を見ながらコピペしてみてください。
+
+```bash
+sudo apt install gconf-service
+sudo apt install lib32gcc1
+sudo apt install lib32stdc++6
+sudo apt install libasound2
+sudo apt install libc6
+sudo apt install libc6-i386
+sudo apt install libcairo2
+sudo apt install libcap2
+sudo apt install libcups2
+sudo apt install libdbus-1-3
+sudo apt install libexpat1
+sudo apt install libfontconfig1
+sudo apt install libfreetype6
+sudo apt install libgcc1
+sudo apt install libgconf-2-4
+sudo apt install libgdk-pixbuf2.0-0
+sudo apt install libgl1-mesa-glx
+sudo apt install libgl1
+sudo apt install libglib2.0-0
+sudo apt install libglu1-mesa
+sudo apt install libglu1
+sudo apt install libgtk2.0-0
+sudo apt install libnspr4
+sudo apt install libnss3
+sudo apt install libpango1.0-0
+sudo apt install libstdc++6
+sudo apt install libx11-6
+sudo apt install libxcomposite1
+sudo apt install libxcursor1
+sudo apt install libxdamage1
+sudo apt install libxext6
+sudo apt install libxfixes3
+sudo apt install libxi6
+sudo apt install libxrandr2
+sudo apt install libxrender1
+sudo apt install libxtst6
+sudo apt install zlib1g
+sudo apt install debconf
+sudo apt install npm
+```
+## トラブルシューティング
+
+上のコマンドを実行しても動かない場合は、そもそも 3D (OpenGL) がうまく動いていない可能性もあるので、 glxgears を起動してみて、ギアが回っているウインドウが表示されるかチェックしてみてください。 glxgears は次のコマンドで実行できます。
+
+```bash
+sudo apt install mesa-utils
+glxgears
+```
+
+## VirtualBox 上の Ubuntu で Unity が起動できない場合
+
+VirtualBox 上で動かす場合は、仮想マシンの設定を確認してみてください。
+設定項目が変更できない場合は、仮想マシンの電源をオフにしてから設定画面を再度開いてください。
+
+- VirtualBox の設定画面を開く
+- 「ディスプレイ」タブを開く
+- 「ビデオメモリー」を 128 MB にする
+- 「グラフィックスコントローラ」を VBoxSVGA にする
+  - VMSVGA ではうまく動きませんでした (VirtualBox 6.0.12)。
+- 「3Dアクセラレーションを有効化」のチェックを有効にする
+
+上記の設定後、仮想マシンを起動して、
+
+- VirtualBox のメニューから 「デバイス」 → 「Guest Additions CD イメージの挿入」
+- 自動起動での実行確認画面が出たら、パスワードを入力する
+- 「Press Return to close this window」が表示されるまで待つ
+- 仮想マシンを再起動
+
+この設定で Unity が起動できるようになると思います。
+Guest Additions のインストールでエラーが出る場合は、次のコマンドを入力した後で再度実行してみてください。
+
+```bash
+sudo apt install build-essential
+```
