@@ -34,10 +34,10 @@ Unity Hub をインストールしておくと、 Unity Hub の GUI からイン
 - プロジェクト名等を入力して「作成」ボタンを押す
 - Unity が起動する
 
-ここで、「Failed to initialize unity graphics」と表示されて Unity が起動できない場合は、[このページ](https://forum.unity.com/threads/unity-on-linux-release-notes-and-known-issues.350256/) から、必要なパッケージがインストールされているか確認してください。
+ここで、「Failed to initialize unity graphics」と表示されて Unity が起動できない場合は、[このページ](https://forum.unity.com/threads/unity-on-linux-release-notes-and-known-issues.350256/) を開いて、必要なパッケージがインストールされているか確認してください。
 「Dependencies and Recommended Packages」のところに、起動に必要なパッケージの一覧が書かれています。
-簡単に確認できるように、コピペで使えるコマンド一覧を書いておきます。ターミナルに張り付けると確認できます。
-一気に全部コピペすると問題が起こった時に対処できなくなりそうなので、２，３行ずつ張り付けてみて、様子を見ながらコピペしてみてください。
+簡単に確認とインストールができるように、コピペで使えるコマンド一覧を書いておきます。ターミナルに張り付けると実行できます。
+一気に全部コピペすると問題が起こった時に対処できなくなりそうなので、２～３行ずつ張り付けてみて、様子を見ながらコピペしてみてください。
 
 ```bash
 sudo apt install gconf-service
@@ -91,8 +91,8 @@ glxgears
 
 ## VirtualBox 上の Ubuntu で Unity が起動できない場合
 
-VirtualBox 上で動かす場合は、仮想マシンの設定を確認してみてください。
-設定項目が変更できない場合は、仮想マシンの電源をオフにしてから設定画面を再度開いてください。
+次の仮想マシンの設定を確認してみてください。
+設定項目がグレーアウトされて変更できない場合は、仮想マシンの電源をオフにしてから設定画面を再度開いてください。
 
 - VirtualBox の設定画面を開く
 - 「ディスプレイ」タブを開く
